@@ -1,11 +1,11 @@
+
+import { Link } from 'react-router-dom';
 function Navbar() {
   return (
     <nav>
-      <a href="/">Accueil</a>
-      {" | "}
-      <a href="#etudiants">Étudiants</a>
-      {" | "}
-      <a href="#contact">contact</a>
+      <Link to="/">Accueil</Link>
+      <Link to="/etudiants">Étudiants</Link>
+      <Link to="/contact">Contact</Link>
     </nav>
   );
 }
